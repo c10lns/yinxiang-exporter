@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>印象笔记导出</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>印象笔记导出</h1>
+      </header>
+
+      <label for="targetCount">抓取条数（0 为全部）</label>
+      <input id="targetCount" type="number" min="0" step="1" value="0" />
+
+      <div class="actions">
+        <button id="startBtn">开始导出</button>
+        <button id="stopBtn" disabled>停止</button>
+      </div>
+
+      <p id="stats">已导出: 0 / 0</p>
+      <pre id="log" aria-live="polite"></pre>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

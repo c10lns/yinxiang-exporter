@@ -1,0 +1,35 @@
+body {
+  width: 320px;
+  margin: 12px;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+button {
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 8px 12px;
+}
+
+#log {
+  height: 120px;
+  overflow: auto;
+  background: #f5f5f7;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 0;
+}

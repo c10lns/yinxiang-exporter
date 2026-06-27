@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Yinxiang Notes Exporter",
+  "version": "1.0.0",
+  "description": "Export Imprint notes as one markdown file with optional target count.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "downloads",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "https://app.yinxiang.com/*"
+  ],
+  "action": {
+    "default_title": "Export Yinxiang Notes",
+    "default_popup": "src/popup.html"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://app.yinxiang.com/*"],
+      "js": ["src/content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
